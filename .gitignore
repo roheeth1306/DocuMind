@@ -1,0 +1,17 @@
+# Environments and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Local data (uploaded PDFs, indexes) and private files
+data/
+sample.pdf
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

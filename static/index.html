@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080B14">
+  <title>DocuMind — Local Document Intelligence</title>
+  <meta name="description" content="Ask questions about your PDF documents with a fully local AI. Answers cite the source page; nothing leaves your computer.">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+
+  <div class="app-shell" id="appShell">
+    <aside class="sidebar" id="sidebar" aria-label="Workspace navigation">
+      <div class="sidebar-top">
+        <div class="brand-mark brand-mark-lg" aria-hidden="true">
+          <span class="brand-mark-glow"></span>
+          <svg viewBox="0 0 32 32" role="img" aria-label="DocuMind logo">
+            <defs>
+              <linearGradient id="logoGradient" x1="4" y1="3" x2="28" y2="29" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#A78BFA"/>
+                <stop offset=".55" stop-color="#8B5CF6"/>
+                <stop offset="1" stop-color="#22D3EE"/>
+              </linearGradient>
+            </defs>
+            <rect x="4.5" y="3.5" width="23" height="25" rx="7" fill="url(#logoGradient)"/>
+            <path d="M11 10.5h7.2a4.8 4.8 0 0 1 0 9.6H11z" fill="#080B14" opacity=".9"/>
+            <path d="M11 20.1h4.2" stroke="#080B14" stroke-width="2.1" stroke-linecap="round" opacity=".9"/>
+            <circle cx="23.2" cy="10.2" r="2.1" fill="#F1F5F9"/>
+          </svg>
+        </div>
+        <div class="sidebar-brand-copy">
+          <span class="sidebar-brand-name">DocuMind</span>
+          <span class="sidebar-brand-tag">LOCAL INTELLIGENCE</span>
+        </div>
+      </div>
+
+      <div class="sidebar-scroll">
+        <button class="new-chat-button" id="newChatBtn" type="button">
+          <span data-icon="plus"></span>
+          <span>New Chat</span>
+          <span class="new-chat-shortcut">N</span>
+        </button>
+
+        <nav class="side-nav" aria-label="Primary">
+          <button class="side-nav-item" id="navDocuments" type="button">
+            <span data-icon="documents"></span>
+            <span>My Documents</span>
+            <span class="nav-badge" id="docCount">0</span>
+          </button>
+          <button class="side-nav-item" id="navHistory" type="button">
+            <span data-icon="history"></span>
+            <span>Chat History</span>
+          </button>
+          <button class="side-nav-item" id="navSettings" type="button">
+            <span data-icon="settings"></span>
+            <span>Settings</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-divider"></div>
+
+        <div class="document-section">
+          <div class="section-heading">
+            <span>Documents <small>· select for chat</small></span>
+            <button class="mini-icon-btn" id="uploadBtn" type="button" title="Upload a PDF" aria-label="Upload a PDF">
+              <span data-icon="upload"></span>
+            </button>
+          </div>
+          <div class="document-list" id="docList" aria-live="polite">
+            <div class="document-list-empty">
+              <span data-icon="file"></span>
+              <p>No documents yet</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar-footer">
+        <button class="local-model-card" id="sidebarModelCard" type="button" title="Local AI connection">
+          <span class="local-model-icon"><span data-icon="cpu"></span></span>
+          <span class="local-model-copy">
+            <span class="local-model-name" id="sidebarModelName">Qwen 3.5 4B</span>
+            <span class="local-model-meta">Ollama · on device</span>
+          </span>
+          <span class="status-dot" id="sidebarModelDot"></span>
+        </button>
+      </div>
+
+      <div class="sidebar-resizer" id="sidebarResizer" role="separator" aria-label="Resize sidebar (use left and right arrow keys)" aria-orientation="vertical" aria-valuemin="220" aria-valuemax="390" aria-valuenow="280" tabindex="0"></div>
+    </aside>
+
+    <div class="main-shell">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-button only-mobile" id="menuBtn" type="button" aria-label="Open navigation">
+            <span data-icon="menu"></span>
+          </button>
+          <div class="header-brand">
+            <span class="header-brand-name">DocuMind</span>
+            <span class="header-brand-tag">DOCUMENT WORKSPACE</span>
+          </div>
+        </div>
+
+        <div class="header-document">
+          <span class="header-eyebrow">CHAT CONTEXT</span>
+          <div class="header-document-row">
+            <span class="header-document-name" id="headerDocName">No documents selected</span>
+            <span class="status-chip is-idle" id="headerDocStatus">Idle</span>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <button class="ai-pill" id="headerAiStatus" type="button" title="Local AI connection">
+            <span class="status-dot" id="headerAiDot"></span>
+            <span class="ai-pill-text" id="headerAiText">Checking local AI</span>
+          </button>
+          <button class="icon-button" id="settingsBtn" type="button" title="Settings" aria-label="Open settings">
+            <span data-icon="settings"></span>
+          </button>
+        </div>
+      </header>
+
+      <div class="workspace" id="workspace">
+        <main class="pdf-panel glass-panel" id="pdfPanel" aria-label="PDF viewer">
+          <div class="pdf-toolbar">
+            <div class="pdf-file-row">
+              <div class="pdf-file-icon"><span data-icon="pdf"></span></div>
+              <div class="pdf-file-copy">
+                <span class="pdf-filename" id="pdfFilename">No document selected</span>
+                <span class="pdf-meta" id="pdfMeta">Upload a PDF to begin reading</span>
+              </div>
+              <div class="pdf-toolbar-actions">
+                <button class="icon-button" id="fullscreenBtn" type="button" title="Full screen" aria-label="Toggle full screen">
+                  <span data-icon="maximize"></span>
+                </button>
+                <button class="icon-button" id="closePdfBtn" type="button" title="Close document" aria-label="Close document">
+                  <span data-icon="close"></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="pdf-doc-switcher" id="pdfDocSwitcher" aria-label="Documents in this conversation"></div>
+
+            <div class="pdf-controls" id="pdfControls">
+              <div class="control-cluster" aria-label="Page navigation">
+                <button class="control-button" id="prevPageBtn" type="button" title="Previous page" aria-label="Previous page">
+                  <span data-icon="chevron-left"></span>
+                </button>
+                <label class="page-jump">
+                  <span class="sr-only">Page number</span>
+                  <input id="pageInput" type="number" min="1" value="1" inputmode="numeric">
+                  <span class="page-total">/ <span id="pageTotal">0</span></span>
+                </label>
+                <button class="control-button" id="nextPageBtn" type="button" title="Next page" aria-label="Next page">
+                  <span data-icon="chevron-right"></span>
+                </button>
+              </div>
+
+              <div class="control-cluster zoom-cluster" aria-label="Zoom">
+                <button class="control-button" id="zoomOutBtn" type="button" title="Zoom out" aria-label="Zoom out">
+                  <span data-icon="minus"></span>
+                </button>
+                <span class="zoom-label" id="zoomLabel">100%</span>
+                <button class="control-button" id="zoomInBtn" type="button" title="Zoom in" aria-label="Zoom in">
+                  <span data-icon="plus"></span>
+                </button>
+                <button class="fit-button" id="fitBtn" type="button" title="Fit page to panel">Fit</button>
+              </div>
+
+              <div class="search-field">
+                <span class="search-icon" data-icon="search"></span>
+                <input id="pdfSearchInput" type="text" placeholder="Search document" autocomplete="off" spellcheck="false" aria-label="Search document">
+                <span class="search-count" id="searchCount"></span>
+                <button class="search-nav" id="prevMatchBtn" type="button" title="Previous match" aria-label="Previous match">
+                  <span data-icon="chevron-up"></span>
+                </button>
+                <button class="search-nav" id="nextMatchBtn" type="button" title="Next match" aria-label="Next match">
+                  <span data-icon="chevron-down"></span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="pdf-scroll" id="pdfScroll">
+            <div class="pdf-empty" id="pdfEmpty">
+              <div class="empty-orb"><span data-icon="book"></span></div>
+              <h2>Your document, illuminated</h2>
+              <p>Upload a PDF to read it here while asking questions grounded in its pages.</p>
+              <button class="primary-button" id="pdfEmptyUploadBtn" type="button">
+                <span data-icon="upload"></span>
+                <span>Upload a PDF</span>
+              </button>
+            </div>
+
+            <div class="pdf-page-wrap" id="pdfPageWrap" hidden>
+              <div class="pdf-page-frame">
+                <div class="pdf-loading" id="pdfLoading">
+                  <span class="spinner"></span>
+                  <span>Rendering page</span>
+                </div>
+                <div class="pdf-error" id="pdfError" hidden>
+                  <span data-icon="alert"></span>
+                  <p id="pdfErrorText">This page could not be rendered.</p>
+                </div>
+                <img class="pdf-page-image" id="pdfPageImage" alt="PDF page" hidden>
+              </div>
+              <div class="pdf-page-badge" id="pdfPageBadge">Page 1</div>
+            </div>
+          </div>
+        </main>
+
+        <div class="pdf-scrim" id="pdfScrim" hidden></div>
+
+        <section class="chat-panel glass-panel" id="chatPanel" aria-label="AI assistant">
+          <div class="chat-header">
+            <div class="assistant-identity">
+              <div class="assistant-orb"><span data-icon="sparkles"></span></div>
+              <div>
+                <h1>AI Assistant</h1>
+                <p><span class="status-dot" id="chatModelDot"></span><span id="chatModelLabel">Qwen 3.5 4B</span> · Local inference</p>
+              </div>
+            </div>
+            <div class="chat-header-actions">
+              <button class="view-document-button" id="viewDocBtn" type="button" title="View a document">
+                <span data-icon="book"></span>
+                <span>View document</span>
+              </button>
+              <button class="icon-button" id="clearChatBtn" type="button" title="Clear conversation" aria-label="Clear conversation">
+                <span data-icon="trash"></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+
+          <div class="chat-composer">
+            <div class="composer-shell" id="composerShell">
+              <textarea id="chatInput" rows="1" placeholder="Ask anything about your documents…" aria-label="Ask a question about your documents"></textarea>
+              <button class="send-button" id="sendBtn" type="button" title="Send question" aria-label="Send question" disabled>
+                <span data-icon="send"></span>
+              </button>
+            </div>
+            <div class="composer-meta">
+              <span id="composerHint">Enter to send · Shift + Enter for a new line</span>
+              <span class="composer-context" id="chatContext">No documents selected</span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <div class="sidebar-scrim" id="sidebarScrim" hidden></div>
+
+  <div id="modalRoot"></div>
+  <div class="toast-root" id="toastRoot" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
