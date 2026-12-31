@@ -1,0 +1,20 @@
+20|seconds|Which unit of time does the Age field use?
+14|10%|What typical percentage of the interval since Last-Modified is suggested for heuristic expiration?
+22|only-if-cached|Which request directive asks to obtain only a stored response?
+0|No CDN benchmark|What cache hit ratio did Fastly achieve worldwide in May 2024?
+11|Vary|Which header field names the request fields a cache uses to distinguish selected responses?
+21|max-stale|Which request directive expresses willingness to accept a response past expiration?
+17|304|Which numeric validation response status indicates Not Modified?
+0|No specific browser capacity|What maximum disk cache size in MB does Chrome 120 use on Windows?
+24|private|Which unqualified directive limits storage to private caches rather than shared caches?
+6|2147483648|What historical integer represents infinity in the delta-seconds discussion?
+21|min-fresh|Which request directive asks that a response stay fresh for at least a specified number of seconds?
+0|No pricing|How much does CloudFront charge per million cache lookups in Singapore?
+25|s-maxage|Which shared-cache directive overrides both max-age and Expires for freshness lifetime?
+18|HEAD|Which HTTP method can freshen stored GET responses without transferring the body?
+22|504|What gateway error code is suggested if a disconnected cache cannot satisfy must-revalidate?
+0|No benchmark hardware|How many gigabytes of RAM did the authors use when benchmarking a proxy cache?
+26|Expires|Which response field gives an absolute date and time after which a response is stale?
+22|no-transform|Which request directive tells intermediaries to avoid modifying the content?
+27|Warning|What field for additional information about possibly incorrect responses was obsoleted by this specification?
+0|No browser defaults|Which cache eviction algorithm did Firefox 125 use by default?

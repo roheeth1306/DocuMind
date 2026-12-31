@@ -1,0 +1,17 @@
+{
+  "sha256": "b6568a38d67db4adf0bde683ccc3aa924c60dd9c4bb326594e1afc6d550ce04d",
+  "errors": {
+    "1-1f3bece": "Missed title expansion",
+    "2-1131285": "Missing Fast YOLO performance pair",
+    "2-1e72ae6": "Missing Fast YOLO performance pair",
+    "2-b273dab": "Missing Fast YOLO performance pair",
+    "4-60564dc": "Confused predictor selection by IoU with assigning the object to its center cell",
+    "4-7141b6b": "Confused predictor selection by IoU with assigning the object to its center cell",
+    "5-1f3bece": "Missed 135 epochs",
+    "5-4e9cb4b": "Missed 135 epochs",
+    "12-13e767d": "Missing Faster R-CNN performance pair",
+    "12-8c86d0b": "Missing Faster R-CNN performance pair",
+    "13-461ef7b": "Missing batch size and momentum",
+    "17-03dc6dd": "Did not find proposal counts"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "sha256": "ae042421531ea84245f06e5abae543b117867a81a6ee2cfc4e1efd9f31446588",
+  "errors": {
+    "5-16b88ac": "Page 31 gives 36,219 fps, different from the page 8 reference. Accepted in the alternate score.",
+    "6-3cde831": "Page 45 uses three days, less precise than the 66-hour reference. Accepted in the alternate score."
+  }
+}

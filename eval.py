@@ -1,81 +1,48 @@
-"""Automatic test for DocuMind: measures retrieval, answer accuracy and refusals.
-
-Run:  python eval.py
-Needs Ollama running with your model installed.
-"""
-
-import sys
-
-from document_processor import chunk_pages, extract_pages
-from llm import LLMError, ask_llm
+from document_processor import extract_pages, chunk_pages
 from vector_store import build_index, search
+from llm import ask_llm
 
-PDF = "sample_docs/Nova_Retail_Annual_Report_FY2025.pdf"
+PDF = "sample.pdf"
 
-# (question, words the answer must contain, correct page or None if it should be refused)
+# (question, words the answer must contain, correct page or None)
 TESTS = [
-    ("Who is the CEO of Nova Retail?", ["Meera Iyer"], 3),
-    ("How many stores does the company have, and how many opened this year?", ["140", "25"], 2),
-    ("Which segment earns the most revenue, and what share?", ["Apparel", "55"], 3),
-    ("What are the company's plans for FY2026?", ["30", "15"], 6),
-    ("What was the net profit in FY2024?", ["27"], 4),
-    ("What was the earnings per share in FY2025?", ["7.60"], 4),
-    ("What were the total assets as at 31 March 2025?", ["410"], 5),
-    ("Who is the CFO of the company?", None, None),
-    ("What was the share price on 31 March 2025?", None, None),
-    ("How many stores does Nova Retail have in Germany?", None, None),
-    ("Which business line brings in the largest portion of sales?", ["Apparel", "55"], 3),
-    ("How did profit change compared with last year?", ["41"], 4),
-    ("Is the company more or less indebted than last year?", ["0.45", "0.62"], 5),
-    ("How big is the workforce?", ["4200"], 3),
-    ("Who audits the company's accounts?", ["Sundar"], 6),
-    ("What fraction of sales came from the internet in FY2025 and before that?", ["22", "15"], 3),
-    ("By how much did revenue grow in INR crore from FY2024 to FY2025?", ["82"], 4),
-    ("What was the dividend per share in FY2024?", None, None),
-    ("What is the company's revenue in US dollars?", None, None),
+    ("How much are ABC Company's total assets at 31 December 2017?", ["57000"], 4),
+    ("What happens to equity when goods that cost 1,500 EUR are sold for 1,900 EUR?", ["400"], 5),
+    ("Whose liabilities are banknotes?", ["central bank"], 18),
+    ("Does the Basel Committee have legal authority over banks?", ["not"], 44),
+    ("What five parameters determine a bond's future cash flows?", ["face value", "coupon rate", "maturity"], 49),
+    ("What is the current repo rate of the Reserve Bank of India?", None, None),
 ]
 
+pages = extract_pages(PDF)
+chunks = chunk_pages(pages, PDF)
+index = build_index(chunks)
 
-def main():
-    pages = extract_pages(PDF)
-    chunks = chunk_pages(pages, PDF)
-    index = build_index(chunks)
-    print(f"Indexed {len(chunks)} chunks from {PDF}\n")
+retrieval_ok = answer_ok = refuse_ok = 0
+answerable = sum(1 for t in TESTS if t[1])
+unanswerable = len(TESTS) - answerable
 
-    retrieval_ok = answer_ok = refuse_ok = 0
-    answerable = sum(1 for test in TESTS if test[1])
-    unanswerable = len(TESTS) - answerable
+for number, (question, keywords, page) in enumerate(TESTS, start=1):
+    top = search(index, chunks, question)
+    answer = ask_llm(question, top)
 
-    for number, (question, keywords, page) in enumerate(TESTS, start=1):
-        top = search(index, chunks, question)
-        try:
-            answer = ask_llm(question, top)
-        except LLMError as error:
-            sys.exit(f"\nStopped: {error}")
+    if keywords:  # question that HAS an answer in the document
+        found_page = page in [c["page"] for c in top]
+        clean = answer.replace(",", "").lower()
+        correct = all(k.lower() in clean for k in keywords)
+        retrieval_ok += found_page
+        answer_ok += correct
+        if not correct:
+            print("   Question:", question)
+            print("   Model said:", answer)
+        print(f"Q{number}: retrieval {'OK' if found_page else 'FAIL'} | "
+              f"answer {'OK' if correct else 'FAIL'}")
+    else:  # question that should be refused
+        refused = "could not find" in answer.lower()
+        refuse_ok += refused
+        print(f"Q{number}: refusal {'OK' if refused else 'FAIL'}")
 
-        if keywords:  # a question that HAS an answer in the document
-            found_page = page in [chunk["page"] for chunk in top]
-            clean = answer.replace(",", "").lower()
-            correct = all(word.lower() in clean for word in keywords)
-            retrieval_ok += found_page
-            answer_ok += correct
-            print(f"Q{number}: retrieval {'OK' if found_page else 'FAIL'} | answer {'OK' if correct else 'FAIL'}")
-            if not correct:
-                print("   Question:", question)
-                print("   Model said:", answer)
-        else:  # a question that should be refused
-            refused = "could not find" in answer.lower()
-            refuse_ok += refused
-            print(f"Q{number}: refusal {'OK' if refused else 'FAIL'}")
-            if not refused:
-                print("   Question:", question)
-                print("   Model said:", answer)
-
-    print("\n--- RESULTS ---")
-    print(f"Right page retrieved: {retrieval_ok}/{answerable}")
-    print(f"Correct answers:      {answer_ok}/{answerable}")
-    print(f"Correct refusals:     {refuse_ok}/{unanswerable}")
-
-
-if __name__ == "__main__":
-    main()
+print("\n--- RESULTS ---")
+print(f"Right page retrieved: {retrieval_ok}/{answerable}")
+print(f"Correct answers:      {answer_ok}/{answerable}")
+print(f"Correct refusals:     {refuse_ok}/{unanswerable}")

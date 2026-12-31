@@ -1,0 +1,20 @@
+2|2.1%|What December median real GDP growth is projected for 2025 in Table 1?
+2|2.3 to 2.6 percent|What is the December central tendency interval for headline PCE inflation for 2025?
+0|No named projections|What was Chair Powell's own individual 2026 unemployment forecast?
+16|plus or minus 1.7 percentage points|In Table 2 what is the historical projection error range for 2025 real GDP growth?
+2|3.9% and 3.4%|Compare the December and September median projections for the 2025 federal funds rate in that order.
+1|December 17 and 18 2024|On which dates did the meeting associated with these December projections take place?
+0|No realized outcome|What was the realized federal funds target midpoint on December 31 2027?
+2|three highest and three lowest|Which observations are excluded when calculating the central tendency for each year?
+16|2004 through 2023|What historical forecast years underlie the winter error ranges in Table 2?
+2|2.1 to 3.2 percent|Give the full December range across participants for 2025 core PCE inflation.
+0|No city forecasts|What is the projected 2026 unemployment rate for Boston alone?
+15|70%|Which confidence interval percentage is plotted in Figure 5 for the federal funds rate?
+2|average civilian unemployment in Q4|What time period is averaged for each projected annual civilian unemployment rate?
+16|plus or minus 2.3 percentage points|What error band does Table 2 give for short-term interest rates in 2027?
+0|No recession probability|What numerical probability did the Committee assign to a US recession in 2027?
+2|3.0%|What is the December longer-run median federal funds rate projection?
+2|2.8%|What is the December median projection for core PCE inflation in 2024?
+15|20 years|How many prior years of forecasts were used for the Figure 5 confidence interval?
+2|4.3%|What is the December median unemployment rate projection for 2026?
+0|No housing projections|What percentage change in nationwide home prices was projected specifically for 2026?

@@ -1,0 +1,20 @@
+2|Frank Borman|Who was designated spacecraft commander for Apollo 8?
+3|10|How many lunar orbits did the full-duration mission plan call for?
+0|No actual audience|How many people in Australia actually watched the Christmas Eve broadcast?
+2|William Anders|Who is listed as lunar module pilot on the primary Apollo 8 crew?
+8|36229 feet per second|What entry velocity was expected specifically for Apollo 8 in feet per second?
+5|about 66 hours|How long was the outbound translunar coast period expected to last?
+0|No reunion headcount|How many guests attended the mission's 50th anniversary reunion in 2018?
+2|Neil Armstrong|Who was the backup spacecraft commander for the planned mission?
+7|Solar Particle Alert Network|What does SPAN stand for in the solar flare monitoring discussion?
+4|December 27|On which date did the December lunar launch window close?
+0|No later auction result|How much did a flown Apollo 8 checklist sell for in 2021?
+3|about 147 hours|How many hours after liftoff was Earth landing planned in the full-duration mission summary?
+8|1350 nautical miles|What nominal entry range is specified for either primary or backup control mode?
+2|December 21 at 7:51 am EST|Give the scheduled launch day and Eastern time for the first manned lunar orbit mission.
+0|No contemporary museum attendance|How many people viewed the command module at the Chicago museum in 2023?
+5|second or third Earth orbit|During which Earth orbits could the Saturn V third stage restart for departure?
+8|Apollo 4|Which unmanned Apollo mission tested the heatshield in November 1967?
+3|no|Did the Apollo 8 plan include a real lunar module aboard the launch vehicle?
+2|Fred Haise|Who held the backup lunar module pilot position for Apollo 8?
+0|No film award|Which documentary about this mission won an award at a film festival in 2022?

@@ -1,0 +1,20 @@
+2|25|Under Article I what minimum age must a Representative have reached?
+3|9 years|How long must a Senator have held US citizenship before qualifying?
+4|House of Representatives|In which chamber must bills raising revenue begin?
+0|No incumbent names|Who was Speaker of the House in July 2024?
+6|35|What is the minimum age for the President?
+7|impeachment|Which cases are excepted from the President's power to grant pardons for offenses against the United States?
+10|9 states|How many states' conventions had to ratify for the Constitution to take effect among them?
+0|No court decision data|How many opinions did the Supreme Court publish during its 2022 term?
+4|Sundays|Which days are excluded from the ten-day period for the President to return a bill?
+8|good behaviour|Under what conduct condition do federal judges retain their offices?
+12|owner|Whose consent is required for soldiers to be quartered in a house in peacetime?
+0|No legislative payroll|What was a US Senator's salary in dollars in 2021?
+13|20 dollars|What monetary threshold must the value in controversy exceed in the Seventh Amendment?
+17|twice|Under the Twenty-second Amendment how many times at most can a person be elected President?
+14|punishment for crime after conviction|What exception does the Thirteenth Amendment give to its ban on involuntary servitude?
+0|No voting results|How many electoral votes did the winner of the 2012 presidential election receive?
+3|two thirds|What fraction must concur for a chamber to expel a member?
+7|two thirds of senators present|What proportion of senators present must concur for the President to make treaties?
+2|House of Representatives|Which body holds the sole power of impeachment as opposed to trying impeachments?
+0|No judicial roster|Who was Chief Justice in 1999?

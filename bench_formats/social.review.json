@@ -1,0 +1,9 @@
+{
+  "sha256": "8222028324824d09054283e94eb3498e799c528269f123be40a765f0a8ed71e5",
+  "errors": {
+    "6-0d0af2d": "Missed the annual salary",
+    "6-8cace31": "Missed the annual salary",
+    "15-710f115": "Reported the amount only for the initial year and contradicted the annual authorization",
+    "15-de88692": "Misassigned the amount to Title IV and declined to confirm the requested annual amount"
+  }
+}

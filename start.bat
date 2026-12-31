@@ -5,5 +5,5 @@ if not exist venv (
 )
 call venv\Scripts\activate
 pip install -r requirements.txt
-python server.py
+python run.py
 pause

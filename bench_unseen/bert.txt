@@ -1,0 +1,20 @@
+3|340 million|How many total parameters does BERT Large have?
+4|30000|How many entries are in the WordPiece vocabulary?
+13|256 sequences|What sequence batch size was used for pre-training?
+0|No cost|What was the actual dollar cost of one four-day pre-training run?
+5|800 million|How many words did BooksCorpus contribute?
+4|80%|Among selected masked LM positions, how often was the explicit MASK token used?
+13|64|How many TPU chips in total were used for the larger model?
+0|No German corpus|How many German Wikipedia articles were in a separate German pre-training corpus?
+6|3|How many epochs of fine tuning were used across all GLUE tasks?
+13|10000|How many initial steps did the learning rate warmup span?
+3|16|How many self-attention heads are specified for BERT Large?
+0|No smartphone benchmark|What was BERT Base's median inference latency on an iPhone 15?
+4|50%|In next sentence prediction how often is the second sentence random?
+5|2500 million|How many words were drawn from English Wikipedia?
+13|4 days|How long did each pre-training job take?
+0|No power consumption|How many megawatt-hours did the TPU pod consume per training run?
+3|1024|What hidden size H is given for BERT Large?
+4|15%|What share of WordPiece positions are selected for masked language modeling?
+13|512|What is the maximum combined input length in tokens in the pre-training procedure?
+0|No training staff count|How many engineers were on call overnight for each pre-training job?

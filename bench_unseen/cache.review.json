@@ -1,0 +1,8 @@
+{
+  "sha256": "f75972af0d2ab26c8b911c8faa05f41e0706c7bde1d67c785e45f0355cf63419",
+  "errors": {
+    "2-1f3bece": "Missed 10%",
+    "5-9ee5b51": "Missed Vary",
+    "5-b11d83e": "Gave conditional headers instead of Vary"
+  }
+}

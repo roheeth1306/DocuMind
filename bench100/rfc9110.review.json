@@ -1,0 +1,8 @@
+{
+  "sha256": "474d58f3af49edbd37ca6a196d7f8339b3dd44a513f9582c639543739db8be47",
+  "errors": {
+    "F1": "Did not confirm GET",
+    "F9": "Missed TRACE",
+    "F10": "Missed 411"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "sha256": "09b075c1f8ded047696fffd769fac067849c7aca98274264dbb6866d98810e92",
+  "errors": {
+    "2-1f3bece": "Missed launch complex 39-A",
+    "2-ae8b778": "Missed launch complex 39-A",
+    "2-e310033": "Missed launch complex 39-A",
+    "5-8c1420f": "No correct final identification of Collins",
+    "5-8c2c68c": "No correct final identification of Collins",
+    "8-1585338": "Treated 22 hours as EVA and declined the total stay",
+    "9-680ba27": "Failed to identify Saturn V",
+    "9-8bad9ed": "Failed to identify Saturn V",
+    "9-9178539": "Failed to identify Saturn V",
+    "12-a4d6f7c": "Missed 60 by 170 nautical miles",
+    "14-5baaf40": "Gave a contingency delay instead of the planned 12-hour option",
+    "14-6015145": "Gave a contingency delay instead of the planned 12-hour option",
+    "14-a32cc5b": "Gave a contingency delay instead of the planned 12-hour option",
+    "17-5902d40": "Missed the 400,000 ft entry interface",
+    "17-d6c5258": "Missed the 400,000 ft entry interface",
+    "19-09fb5d9": "Missed the scheduled 9:32 am EDT launch",
+    "19-9c90457": "Missed the scheduled 9:32 am EDT launch",
+    "19-e094dcd": "Missed the scheduled 9:32 am EDT launch"
+  }
+}

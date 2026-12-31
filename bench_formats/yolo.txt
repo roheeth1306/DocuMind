@@ -1,0 +1,20 @@
+1|You Only Look Once|What does YOLO stand for in this paper?
+6|52.7 mAP and 155 FPS|In Table 1 what mAP and frame rate does Fast YOLO achieve?
+0|No Android benchmark|What latency did Fast YOLO achieve on a Pixel 8 phone?
+2|cell containing the object center|How is the grid cell responsible for an object selected?
+4|135 epochs|Approximately how many epochs were used to train the detection network?
+6|63.4 mAP and 45 FPS|Which mAP and FPS pair belongs to the standard YOLO row of the VOC 2007 real-time systems table?
+0|No segmentation result|What mask IoU did the authors report on the Cityscapes segmentation dataset?
+3|24 convolutional and 2 fully connected|How many convolutional and fully connected layers are in the main detection network?
+4|0.5 after the first connected layer|What dropout rate was used and after which layer?
+3|224 by 224 to 448 by 448|How did the input resolution change from classification pretraining to detection?
+0|No retail power measurement|How many watt-hours per thousand frames were measured for the Titan X demo?
+6|73.2 mAP at 7 FPS|Give the accuracy and speed of Faster R-CNN VGG-16 in Table 1.
+4|64 and 0.9|What batch size and momentum were used for detector training?
+2|7 by 7 by 30|What are the three dimensions of the final prediction tensor for PASCAL VOC?
+0|No night-only evaluation|What is the model's mAP on the subset of VOC photos taken after sunset?
+4|20%|How far could random scaling and translation go as a percentage of original image size?
+5|98 versus about 2000|How many box proposals does YOLO make per image compared with Selective Search?
+4|1.5|By what maximum factor were exposure and saturation randomly adjusted in HSV?
+6|66.4 mAP and 21 FPS|In the less-than-real-time portion of Table 1 which mAP and FPS are given for YOLO VGG-16?
+0|No headcount|How many paid annotators did the authors hire specifically to label the webcam demo?

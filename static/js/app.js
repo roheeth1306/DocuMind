@@ -1373,7 +1373,7 @@ function settingsBody() {
     <div class="settings-group">
       <h3>Data</h3>
       <div class="danger-zone">
-        <p>Remove every indexed document, preview copy, and the FAISS index. Original PDFs outside DocuMind are untouched. Chat history remains until you clear it above.</p>
+        <p>Remove every indexed document, preview copy, and the local search index. Original PDFs outside DocuMind are untouched. Chat history remains until you clear it above.</p>
         <button type="button" class="secondary-button danger-button" id="clearAllDocsBtn">${icon("trash")}Clear all documents &amp; index</button>
       </div>
     </div>`;
@@ -1447,7 +1447,7 @@ function openSettingsModal() {
     showConfirm({
       title: "Clear all documents?",
       message:
-        "This permanently removes every indexed document, preview copy, and the FAISS index from DocuMind. This cannot be undone.",
+        "This permanently removes every indexed document, preview copy, and the local search index from DocuMind. This cannot be undone.",
       confirmLabel: "Clear documents",
       danger: true,
       onConfirm: async () => {

@@ -1,0 +1,537 @@
+{
+  "resnet": {
+    "pdf": "tests\\fixtures\\resnet.pdf",
+    "url": "https://arxiv.org/pdf/1512.03385",
+    "sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+    "items": [
+      {
+        "page": 1,
+        "reference": "152",
+        "question": "What maximum depth in layers was evaluated on ImageNet according to the abstract?"
+      },
+      {
+        "page": 6,
+        "reference": "21.43% and 5.71%",
+        "question": "Give the top-1 and top-5 errors for ResNet-152 in the 10-crop validation table, Table 3."
+      },
+      {
+        "page": 4,
+        "reference": "256",
+        "question": "What SGD mini-batch size was used in the ImageNet classification setup?"
+      },
+      {
+        "page": 0,
+        "reference": "No device measurement",
+        "question": "What single-image latency was measured on the Snapdragon 855 for ResNet-50?"
+      },
+      {
+        "page": 7,
+        "reference": "50000 train and 10000 test",
+        "question": "How many training and testing images were in the CIFAR-10 split?"
+      },
+      {
+        "page": 6,
+        "reference": "4.49%",
+        "question": "What single-model top-5 validation error does Table 4 list for ResNet-152?"
+      },
+      {
+        "page": 4,
+        "reference": "factor of ten",
+        "question": "When classification error plateaus, by what factor do the authors reduce the learning rate on ImageNet?"
+      },
+      {
+        "page": 0,
+        "reference": "No per-class figure",
+        "question": "What was ResNet-152's top-1 accuracy for the ImageNet class golden retriever alone?"
+      },
+      {
+        "page": 6,
+        "reference": "3.57%",
+        "question": "What top-5 test error did the ResNet ensemble achieve in Table 5?"
+      },
+      {
+        "page": 4,
+        "reference": "0.0001 and 0.9",
+        "question": "Give the weight decay and momentum used in training the ImageNet classifier."
+      },
+      {
+        "page": 7,
+        "reference": "64000",
+        "question": "At how many iterations did the authors stop the standard CIFAR-10 training schedule?"
+      },
+      {
+        "page": 0,
+        "reference": "No electricity bill",
+        "question": "What was the dollar electricity bill for training the 152-layer model?"
+      },
+      {
+        "page": 6,
+        "reference": "option C",
+        "question": "Which of the three shortcut options uses projection for every shortcut?"
+      },
+      {
+        "page": 3,
+        "reference": "global average pooling",
+        "question": "What kind of pooling precedes the final 1000-way fully connected layer?"
+      },
+      {
+        "page": 7,
+        "reference": "16 32 64",
+        "question": "Which filter counts correspond to CIFAR feature-map sizes 32, 16 and 8, respectively?"
+      },
+      {
+        "page": 0,
+        "reference": "No independent seed variance",
+        "question": "What is the standard deviation of the Table 3 ResNet-101 top-5 error over five random seeds?"
+      },
+      {
+        "page": 4,
+        "reference": "224 by 224",
+        "question": "What spatial crop size was randomly sampled for ImageNet classification training?"
+      },
+      {
+        "page": 6,
+        "reference": "24.52%",
+        "question": "What is the Table 3 top-1 error for ResNet-34 option B?"
+      },
+      {
+        "page": 2,
+        "reference": "no",
+        "question": "Do the identity shortcuts themselves have trainable parameters?"
+      },
+      {
+        "page": 0,
+        "reference": "No carbon footprint",
+        "question": "How many tonnes of CO2 were attributed to all CIFAR-10 experiments combined?"
+      }
+    ]
+  },
+  "yolo": {
+    "pdf": "tests\\fixtures\\yolo.pdf",
+    "url": "https://arxiv.org/pdf/1506.02640",
+    "sha256": "54bcd2dd05dc618849e8a94d8b88fe3eeb37f80e96e200600d38f1f733931678",
+    "items": [
+      {
+        "page": 1,
+        "reference": "You Only Look Once",
+        "question": "What does YOLO stand for in this paper?"
+      },
+      {
+        "page": 6,
+        "reference": "52.7 mAP and 155 FPS",
+        "question": "In Table 1 what mAP and frame rate does Fast YOLO achieve?"
+      },
+      {
+        "page": 0,
+        "reference": "No Android benchmark",
+        "question": "What latency did Fast YOLO achieve on a Pixel 8 phone?"
+      },
+      {
+        "page": 2,
+        "reference": "cell containing the object center",
+        "question": "How is the grid cell responsible for an object selected?"
+      },
+      {
+        "page": 4,
+        "reference": "135 epochs",
+        "question": "Approximately how many epochs were used to train the detection network?"
+      },
+      {
+        "page": 6,
+        "reference": "63.4 mAP and 45 FPS",
+        "question": "Which mAP and FPS pair belongs to the standard YOLO row of the VOC 2007 real-time systems table?"
+      },
+      {
+        "page": 0,
+        "reference": "No segmentation result",
+        "question": "What mask IoU did the authors report on the Cityscapes segmentation dataset?"
+      },
+      {
+        "page": 3,
+        "reference": "24 convolutional and 2 fully connected",
+        "question": "How many convolutional and fully connected layers are in the main detection network?"
+      },
+      {
+        "page": 4,
+        "reference": "0.5 after the first connected layer",
+        "question": "What dropout rate was used and after which layer?"
+      },
+      {
+        "page": 3,
+        "reference": "224 by 224 to 448 by 448",
+        "question": "How did the input resolution change from classification pretraining to detection?"
+      },
+      {
+        "page": 0,
+        "reference": "No retail power measurement",
+        "question": "How many watt-hours per thousand frames were measured for the Titan X demo?"
+      },
+      {
+        "page": 6,
+        "reference": "73.2 mAP at 7 FPS",
+        "question": "Give the accuracy and speed of Faster R-CNN VGG-16 in Table 1."
+      },
+      {
+        "page": 4,
+        "reference": "64 and 0.9",
+        "question": "What batch size and momentum were used for detector training?"
+      },
+      {
+        "page": 2,
+        "reference": "7 by 7 by 30",
+        "question": "What are the three dimensions of the final prediction tensor for PASCAL VOC?"
+      },
+      {
+        "page": 0,
+        "reference": "No night-only evaluation",
+        "question": "What is the model's mAP on the subset of VOC photos taken after sunset?"
+      },
+      {
+        "page": 4,
+        "reference": "20%",
+        "question": "How far could random scaling and translation go as a percentage of original image size?"
+      },
+      {
+        "page": 5,
+        "reference": "98 versus about 2000",
+        "question": "How many box proposals does YOLO make per image compared with Selective Search?"
+      },
+      {
+        "page": 4,
+        "reference": "1.5",
+        "question": "By what maximum factor were exposure and saturation randomly adjusted in HSV?"
+      },
+      {
+        "page": 6,
+        "reference": "66.4 mAP and 21 FPS",
+        "question": "In the less-than-real-time portion of Table 1 which mAP and FPS are given for YOLO VGG-16?"
+      },
+      {
+        "page": 0,
+        "reference": "No headcount",
+        "question": "How many paid annotators did the authors hire specifically to label the webcam demo?"
+      }
+    ]
+  },
+  "projections": {
+    "pdf": "tests\\fixtures\\projections.pdf",
+    "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20241218.pdf",
+    "sha256": "c7db16b2c52b18048bde11ff09721273f542b9344a40aaf3931139c35918448e",
+    "items": [
+      {
+        "page": 2,
+        "reference": "2.1%",
+        "question": "What December median real GDP growth is projected for 2025 in Table 1?"
+      },
+      {
+        "page": 2,
+        "reference": "2.3 to 2.6 percent",
+        "question": "What is the December central tendency interval for headline PCE inflation for 2025?"
+      },
+      {
+        "page": 0,
+        "reference": "No named projections",
+        "question": "What was Chair Powell's own individual 2026 unemployment forecast?"
+      },
+      {
+        "page": 16,
+        "reference": "plus or minus 1.7 percentage points",
+        "question": "In Table 2 what is the historical projection error range for 2025 real GDP growth?"
+      },
+      {
+        "page": 2,
+        "reference": "3.9% and 3.4%",
+        "question": "Compare the December and September median projections for the 2025 federal funds rate in that order."
+      },
+      {
+        "page": 1,
+        "reference": "December 17 and 18 2024",
+        "question": "On which dates did the meeting associated with these December projections take place?"
+      },
+      {
+        "page": 0,
+        "reference": "No realized outcome",
+        "question": "What was the realized federal funds target midpoint on December 31 2027?"
+      },
+      {
+        "page": 2,
+        "reference": "three highest and three lowest",
+        "question": "Which observations are excluded when calculating the central tendency for each year?"
+      },
+      {
+        "page": 16,
+        "reference": "2004 through 2023",
+        "question": "What historical forecast years underlie the winter error ranges in Table 2?"
+      },
+      {
+        "page": 2,
+        "reference": "2.1 to 3.2 percent",
+        "question": "Give the full December range across participants for 2025 core PCE inflation."
+      },
+      {
+        "page": 0,
+        "reference": "No city forecasts",
+        "question": "What is the projected 2026 unemployment rate for Boston alone?"
+      },
+      {
+        "page": 15,
+        "reference": "70%",
+        "question": "Which confidence interval percentage is plotted in Figure 5 for the federal funds rate?"
+      },
+      {
+        "page": 2,
+        "reference": "average civilian unemployment in Q4",
+        "question": "What time period is averaged for each projected annual civilian unemployment rate?"
+      },
+      {
+        "page": 16,
+        "reference": "plus or minus 2.3 percentage points",
+        "question": "What error band does Table 2 give for short-term interest rates in 2027?"
+      },
+      {
+        "page": 0,
+        "reference": "No recession probability",
+        "question": "What numerical probability did the Committee assign to a US recession in 2027?"
+      },
+      {
+        "page": 2,
+        "reference": "3.0%",
+        "question": "What is the December longer-run median federal funds rate projection?"
+      },
+      {
+        "page": 2,
+        "reference": "2.8%",
+        "question": "What is the December median projection for core PCE inflation in 2024?"
+      },
+      {
+        "page": 15,
+        "reference": "20 years",
+        "question": "How many prior years of forecasts were used for the Figure 5 confidence interval?"
+      },
+      {
+        "page": 2,
+        "reference": "4.3%",
+        "question": "What is the December median unemployment rate projection for 2026?"
+      },
+      {
+        "page": 0,
+        "reference": "No housing projections",
+        "question": "What percentage change in nationwide home prices was projected specifically for 2026?"
+      }
+    ]
+  },
+  "apollo8": {
+    "pdf": "tests\\fixtures\\apollo8.pdf",
+    "url": "https://science.nasa.gov/wp-content/uploads/2023/09/Apollo_08.pdf",
+    "sha256": "fb5ba158821c989460f1a84c8efa85d459988529409585d78967f758b4462947",
+    "items": [
+      {
+        "page": 2,
+        "reference": "Frank Borman",
+        "question": "Who was designated spacecraft commander for Apollo 8?"
+      },
+      {
+        "page": 3,
+        "reference": "10",
+        "question": "How many lunar orbits did the full-duration mission plan call for?"
+      },
+      {
+        "page": 0,
+        "reference": "No actual audience",
+        "question": "How many people in Australia actually watched the Christmas Eve broadcast?"
+      },
+      {
+        "page": 2,
+        "reference": "William Anders",
+        "question": "Who is listed as lunar module pilot on the primary Apollo 8 crew?"
+      },
+      {
+        "page": 8,
+        "reference": "36229 feet per second",
+        "question": "What entry velocity was expected specifically for Apollo 8 in feet per second?"
+      },
+      {
+        "page": 5,
+        "reference": "about 66 hours",
+        "question": "How long was the outbound translunar coast period expected to last?"
+      },
+      {
+        "page": 0,
+        "reference": "No reunion headcount",
+        "question": "How many guests attended the mission's 50th anniversary reunion in 2018?"
+      },
+      {
+        "page": 2,
+        "reference": "Neil Armstrong",
+        "question": "Who was the backup spacecraft commander for the planned mission?"
+      },
+      {
+        "page": 7,
+        "reference": "Solar Particle Alert Network",
+        "question": "What does SPAN stand for in the solar flare monitoring discussion?"
+      },
+      {
+        "page": 4,
+        "reference": "December 27",
+        "question": "On which date did the December lunar launch window close?"
+      },
+      {
+        "page": 0,
+        "reference": "No later auction result",
+        "question": "How much did a flown Apollo 8 checklist sell for in 2021?"
+      },
+      {
+        "page": 3,
+        "reference": "about 147 hours",
+        "question": "How many hours after liftoff was Earth landing planned in the full-duration mission summary?"
+      },
+      {
+        "page": 8,
+        "reference": "1350 nautical miles",
+        "question": "What nominal entry range is specified for either primary or backup control mode?"
+      },
+      {
+        "page": 2,
+        "reference": "December 21 at 7:51 am EST",
+        "question": "Give the scheduled launch day and Eastern time for the first manned lunar orbit mission."
+      },
+      {
+        "page": 0,
+        "reference": "No contemporary museum attendance",
+        "question": "How many people viewed the command module at the Chicago museum in 2023?"
+      },
+      {
+        "page": 5,
+        "reference": "second or third Earth orbit",
+        "question": "During which Earth orbits could the Saturn V third stage restart for departure?"
+      },
+      {
+        "page": 8,
+        "reference": "Apollo 4",
+        "question": "Which unmanned Apollo mission tested the heatshield in November 1967?"
+      },
+      {
+        "page": 3,
+        "reference": "no",
+        "question": "Did the Apollo 8 plan include a real lunar module aboard the launch vehicle?"
+      },
+      {
+        "page": 2,
+        "reference": "Fred Haise",
+        "question": "Who held the backup lunar module pilot position for Apollo 8?"
+      },
+      {
+        "page": 0,
+        "reference": "No film award",
+        "question": "Which documentary about this mission won an award at a film festival in 2022?"
+      }
+    ]
+  },
+  "social": {
+    "pdf": "tests\\fixtures\\social.pdf",
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-49/pdf/STATUTE-49-Pg620.pdf",
+    "sha256": "5296895a2ffc7ded77892a07776be42ccab20f64d3cac65b48dea4b97c31d7d2",
+    "items": [
+      {
+        "page": 29,
+        "reference": "August 14 1935",
+        "question": "On what date was the Social Security Act approved according to the closing line of the act?"
+      },
+      {
+        "page": 16,
+        "reference": "3",
+        "question": "How many people were to constitute the Social Security Board as initially established?"
+      },
+      {
+        "page": 1,
+        "reference": "49750000 dollars",
+        "question": "What sum was authorized for state old-age assistance for the fiscal year ending June 30 1936 under Title I?"
+      },
+      {
+        "page": 0,
+        "reference": "No first recipient",
+        "question": "What was the full name of the first person who actually received a monthly retirement check in 1940?"
+      },
+      {
+        "page": 4,
+        "reference": "85 dollars",
+        "question": "What is the ceiling on the monthly benefit rate computed under section 202(a)?"
+      },
+      {
+        "page": 16,
+        "reference": "10000 dollars a year",
+        "question": "What annual salary does the original text set for each Social Security Board member?"
+      },
+      {
+        "page": 7,
+        "reference": "4000000 dollars",
+        "question": "What amount did Title III authorize for state unemployment compensation administration for fiscal 1936?"
+      },
+      {
+        "page": 0,
+        "reference": "No payroll statistics",
+        "question": "How many claims processors were actually hired in Baltimore by December 1937?"
+      },
+      {
+        "page": 9,
+        "reference": "18 and 12 dollars",
+        "question": "For dependent children in the same home what monthly amounts are counted for the first child and for each additional child respectively?"
+      },
+      {
+        "page": 16,
+        "reference": "6 years",
+        "question": "What is the regular term of a Board member excluding initial staggered appointments?"
+      },
+      {
+        "page": 10,
+        "reference": "20000 dollars",
+        "question": "What fixed base allotment per state does section 502(a) give for maternal and child health services?"
+      },
+      {
+        "page": 0,
+        "reference": "No modern estimate",
+        "question": "What was the average monthly beneficiary payment nationwide in 2022?"
+      },
+      {
+        "page": 6,
+        "reference": "2000 dollars",
+        "question": "What minimum total wage amount does the original Title II definition of a qualified individual specify?"
+      },
+      {
+        "page": 16,
+        "reference": "President with advice and consent of Senate",
+        "question": "Who appoints members of the Board and what body's consent is required?"
+      },
+      {
+        "page": 14,
+        "reference": "1500000 dollars",
+        "question": "What annual authorization for child-welfare services appears under Title V Part 3?"
+      },
+      {
+        "page": 0,
+        "reference": "No assigned numbers",
+        "question": "Which nine-digit Social Security number was issued first in practice?"
+      },
+      {
+        "page": 2,
+        "reference": "30 dollars",
+        "question": "What per-person monthly expenditure ceiling applies when computing the Title I state payment for old-age assistance?"
+      },
+      {
+        "page": 16,
+        "reference": "2",
+        "question": "What is the maximum number of Board members allowed to belong to one political party?"
+      },
+      {
+        "page": 10,
+        "reference": "3800000 dollars",
+        "question": "What sum does section 501 authorize annually for maternal and child health services?"
+      },
+      {
+        "page": 0,
+        "reference": "No recorded Senate vote",
+        "question": "What was the final Senate roll-call vote tally on passage of the act?"
+      }
+    ]
+  }
+}

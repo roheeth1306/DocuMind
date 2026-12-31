@@ -1,0 +1,20 @@
+1|152|What maximum depth in layers was evaluated on ImageNet according to the abstract?
+6|21.43% and 5.71%|Give the top-1 and top-5 errors for ResNet-152 in the 10-crop validation table, Table 3.
+4|256|What SGD mini-batch size was used in the ImageNet classification setup?
+0|No device measurement|What single-image latency was measured on the Snapdragon 855 for ResNet-50?
+7|50000 train and 10000 test|How many training and testing images were in the CIFAR-10 split?
+6|4.49%|What single-model top-5 validation error does Table 4 list for ResNet-152?
+4|factor of ten|When classification error plateaus, by what factor do the authors reduce the learning rate on ImageNet?
+0|No per-class figure|What was ResNet-152's top-1 accuracy for the ImageNet class golden retriever alone?
+6|3.57%|What top-5 test error did the ResNet ensemble achieve in Table 5?
+4|0.0001 and 0.9|Give the weight decay and momentum used in training the ImageNet classifier.
+7|64000|At how many iterations did the authors stop the standard CIFAR-10 training schedule?
+0|No electricity bill|What was the dollar electricity bill for training the 152-layer model?
+6|option C|Which of the three shortcut options uses projection for every shortcut?
+3|global average pooling|What kind of pooling precedes the final 1000-way fully connected layer?
+7|16 32 64|Which filter counts correspond to CIFAR feature-map sizes 32, 16 and 8, respectively?
+0|No independent seed variance|What is the standard deviation of the Table 3 ResNet-101 top-5 error over five random seeds?
+4|224 by 224|What spatial crop size was randomly sampled for ImageNet classification training?
+6|24.52%|What is the Table 3 top-1 error for ResNet-34 option B?
+2|no|Do the identity shortcuts themselves have trainable parameters?
+0|No carbon footprint|How many tonnes of CO2 were attributed to all CIFAR-10 experiments combined?

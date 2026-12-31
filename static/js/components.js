@@ -198,7 +198,8 @@ function sourcesHTML(sources) {
   if (!Array.isArray(sources) || sources.length === 0) return "";
   const chips = sources
     .map((source, index) => {
-      return `<button type="button" class="source-chip" data-action="source" data-page="${Number(source.page) || 1}" data-source="${escapeHtml(source.source || "")}" data-doc-id="${escapeHtml(source.document_id || "")}" title="Open page ${Number(source.page) || 1}">
+      const target = escapeHtml(`Open ${source.source || "PDF"}, page ${Number(source.page) || 1}`);
+      return `<button type="button" class="source-chip" data-action="source" data-page="${Number(source.page) || 1}" data-source="${escapeHtml(source.source || "")}" data-doc-id="${escapeHtml(source.document_id || "")}" title="${target}" aria-label="Source ${index+1}. ${target}">
         ${icon("book")}<span>[${index + 1}] p.${Number(source.page) || 1}</span>
       </button>`;
     })
@@ -210,10 +211,10 @@ function sourcesHTML(sources) {
       const scoreLabel = Number.isFinite(score) ? score.toFixed(2) : "—";
       return `<button type="button" class="source-card" data-action="source" data-page="${Number(source.page) || 1}" data-source="${escapeHtml(source.source || "")}" data-doc-id="${escapeHtml(source.document_id || "")}">
         <span class="source-card-head">
-          <span>Source ${index + 1} · Page ${Number(source.page) || 1}</span>
-          <span class="score">similarity ${scoreLabel}</span>
+          <span>Source ${index + 1} · Page ${Number(source.page) || 1}${source.kind === "table" ? " · Table" : ""}${source.ocr ? " · OCR" : ""}</span>
+          <span class="score" title="Cosine similarity between the question and passage. This is not answer confidence.">similarity ${scoreLabel}</span>
         </span>
-        <span class="source-card-snippet">${escapeHtml(source.text || "")}</span>
+        <span class="source-card-snippet"><strong>${escapeHtml(source.source || "")}</strong><br>${escapeHtml(source.text || "").replace(/\n/g, "<br>")}</span>
       </button>`;
     })
     .join("");

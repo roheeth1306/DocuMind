@@ -1,0 +1,7 @@
+{
+  "sha256": "8149b8d696ffa4add71c1c9c7f016f5d9c5d0429c3aff9a99b6b98b88108c942",
+  "errors": {
+    "H6": "Gave both 4 and 21 for translation. 21 is for parsing.",
+    "R6": "Gave both 4 and 21 for translation. 21 is for parsing."
+  }
+}
