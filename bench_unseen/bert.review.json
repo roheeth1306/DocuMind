@@ -1,0 +1,9 @@
+{
+  "sha256": "34297d52f91af5e3f2b55bdbafd43da23ba3a2c3f5cac6fdf598d148f2b946f8",
+  "errors": {
+    "3-11eecde": "Reported words instead of 256 sequences",
+    "3-751b287": "Did not find the sequence count",
+    "3-d766eda": "Reported words instead of 256 sequences",
+    "10-3b771d4": "Missed the 10,000-step warmup"
+  }
+}

@@ -1,0 +1,20 @@
+29|August 14 1935|On what date was the Social Security Act approved according to the closing line of the act?
+16|3|How many people were to constitute the Social Security Board as initially established?
+1|49750000 dollars|What sum was authorized for state old-age assistance for the fiscal year ending June 30 1936 under Title I?
+0|No first recipient|What was the full name of the first person who actually received a monthly retirement check in 1940?
+4|85 dollars|What is the ceiling on the monthly benefit rate computed under section 202(a)?
+16|10000 dollars a year|What annual salary does the original text set for each Social Security Board member?
+7|4000000 dollars|What amount did Title III authorize for state unemployment compensation administration for fiscal 1936?
+0|No payroll statistics|How many claims processors were actually hired in Baltimore by December 1937?
+9|18 and 12 dollars|For dependent children in the same home what monthly amounts are counted for the first child and for each additional child respectively?
+16|6 years|What is the regular term of a Board member excluding initial staggered appointments?
+10|20000 dollars|What fixed base allotment per state does section 502(a) give for maternal and child health services?
+0|No modern estimate|What was the average monthly beneficiary payment nationwide in 2022?
+6|2000 dollars|What minimum total wage amount does the original Title II definition of a qualified individual specify?
+16|President with advice and consent of Senate|Who appoints members of the Board and what body's consent is required?
+14|1500000 dollars|What annual authorization for child-welfare services appears under Title V Part 3?
+0|No assigned numbers|Which nine-digit Social Security number was issued first in practice?
+2|30 dollars|What per-person monthly expenditure ceiling applies when computing the Title I state payment for old-age assistance?
+16|2|What is the maximum number of Board members allowed to belong to one political party?
+10|3800000 dollars|What sum does section 501 authorize annually for maternal and child health services?
+0|No recorded Senate vote|What was the final Senate roll-call vote tally on passage of the act?

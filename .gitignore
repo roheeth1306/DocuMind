@@ -1,17 +1,19 @@
-# Environments and caches
 venv/
 .venv/
 __pycache__/
-*.pyc
+*.py[cod]
 .env
-
-# Local data (uploaded PDFs, indexes) and private files
+.env.*
 data/
-sample.pdf
+*.pdf
+*.log
+.pytest_cache/
 
-# Editors and OS
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
-*.log
+benchmark.jsonl
+benchmark-reviewed.jsonl
+benchmark-results.md
+docs/table-replay-*.jsonl

@@ -1,0 +1,10 @@
+{
+  "sha256": "5848d23154f01114cecfc338e386f51f7b70364cb860aa7b862a94cca0e09973",
+  "errors": {
+    "F7": "Missed May 4",
+    "F11": "Missed the signature date",
+    "H11": "Missed the signature date",
+    "R11": "Missed the signature date",
+    "F14": "Missed the 19.8% table entry"
+  }
+}

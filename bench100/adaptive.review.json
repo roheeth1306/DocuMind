@@ -1,0 +1,14 @@
+{
+  "sha256": "aa1b52675d061c15777f6339bb4aabea703980406537cf6297fe538169b4a613",
+  "changes": {
+    "rfc91103": "",
+    "rfc911011": "",
+    "attention2": "",
+    "constitution17": "",
+    "constitution19": "",
+    "constitution20": "",
+    "climate6": "",
+    "climate14": "",
+    "attention6": "Mixed translation beam size 4 with parsing beam size 21"
+  }
+}

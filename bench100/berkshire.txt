@@ -1,0 +1,20 @@
+1|Charlie Munger|Who is described as the architect of the present Berkshire?
+3|37.4 billion dollars|How much was 2023 operating earnings rounded to one decimal billion dollars?
+0|No individual holdings|How many Berkshire shares exactly did Bertie own at year-end 2023?
+2|sister|How is Bertie related to the author?
+8|27.8%|What fraction of Occidental Petroleum common shares did Berkshire own at year-end?
+9|about 9%|How large was Berkshire's approximate stake in each of the five Japanese trading businesses?
+14|May 4 2024|When was the 2024 annual gathering scheduled?
+0|No subsequent closing price|What was Berkshire Class A's closing price on December 31 2024?
+3|23 billion dollar loss|What was the rounded 2022 GAAP net loss in billions?
+11|2010|In what year did Berkshire buy the BNSF railroad?
+15|February 24 2024|What date appears by the signature of the shareholder letter?
+0|No detailed wages|What was the median BNSF locomotive engineer salary for 2023 in dollars?
+14|Greg Abel|Who runs the non-insurance operations according to the letter?
+16|19.8%|What was Berkshire's compounded annual gain during 1965-2023 in the performance table?
+9|1.6 trillion yen|What was the aggregate purchase cost in yen for the five Japanese holdings?
+0|No forecast of share price|What specific Berkshire Class B price target does the author give for 2030?
+1|33 days|How many days before turning 100 did Charlie Munger die?
+7|no|Does Berkshire currently pay dividends according to this letter?
+11|22 billion dollars|How much in total had BNSF spent above GAAP depreciation since its acquisition?
+0|No meeting attendance|How many shareholders actually attended the May 2024 meeting in person?

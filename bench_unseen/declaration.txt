@@ -1,0 +1,20 @@
+1|July 4 1776|On what date did the Second Continental Congress take this action?
+1|consent of the governed|From what source do governments derive their just powers according to the opening argument?
+0|No signing time|At exactly what hour did Benjamin Franklin sign the document?
+2|trial by jury|What type of trial did the authors say they were often denied?
+3|lives fortunes sacred honor|Which three things do the authors pledge to one another at the end?
+4|56|How many signatures does the document say appear on the Declaration?
+0|No ages|How old was George Walton when he signed?
+2|consent|What was missing when taxes were imposed according to the grievances?
+4|Georgia|Which state is listed for Lyman Hall?
+3|repeated injury|What response did the authors say their repeated petitions received?
+0|No vote tally|What was the numerical vote tally of the Virginia delegation on independence?
+5|Delaware|Which state is associated with Caesar Rodney in the list of signers?
+2|king's will|On whose will were judges made dependent for tenure and salaries?
+1|life liberty pursuit of happiness|Name the three examples of unalienable rights in the opening paragraphs.
+0|No print run|How many printed broadsides were produced during the first night of printing?
+5|New York|Under which state does the name Lewis Morris appear?
+2|civil power|What authority did the king allegedly try to make the military superior to?
+3|foreign mercenaries|What kind of armies was the king said to be transporting at that time?
+1|people|Who has the right to alter or abolish destructive government according to this text?
+0|No paper measurements|What was the width of the original parchment in inches?

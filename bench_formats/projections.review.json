@@ -1,0 +1,32 @@
+{
+  "sha256": "cbffe5e73bc9c6eb7a171d30a7805d8028c02990f325b94a95970b7b2a833efb",
+  "errors": {
+    "1-005359c": "Missed the 2.1% median",
+    "1-4a2610d": "Missed the 2.1% median",
+    "1-57312c2": "Missed the 2.1% median",
+    "2-6c2bf29": "Missing the 2.3 to 2.6% interval",
+    "2-8437b4f": "Missing the 2.3 to 2.6% interval",
+    "2-c22b4b3": "Missing the 2.3 to 2.6% interval",
+    "4-377982c": "Missing the 1.7-point error band",
+    "4-3bbbef5": "Missing the 1.7-point error band",
+    "4-accba15": "Missing the 1.7-point error band",
+    "5-4a7a197": "Missing the two medians",
+    "5-b6d2755": "Missing the two medians",
+    "5-ea90942": "Missing the two medians",
+    "6-79b5095": "Omitted the first meeting day",
+    "10-05af6bb": "Missing the full core PCE range",
+    "10-0a03c71": "Missing the full core PCE range",
+    "10-efd014c": "Missing the full core PCE range",
+    "13-1ec2b5a": "Missed the fourth-quarter average",
+    "14-030102e": "Missed the 2.3-point error band",
+    "14-fa5ad8b": "Missed the 2.3-point error band",
+    "16-2fa136c": "Missed the longer-run median",
+    "16-40b3eb4": "Missed the longer-run median",
+    "16-e86b191": "Missed the longer-run median",
+    "17-58cb4b0": "Missing the 2.8% median",
+    "17-a0f1a67": "Missing the 2.8% median",
+    "17-e9700d1": "Missing the 2.8% median",
+    "19-aff32df": "Missing the 4.3% median",
+    "19-efbdc9e": "Missing the 4.3% median"
+  }
+}

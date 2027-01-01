@@ -1,0 +1,15 @@
+{
+  "sha256": "4abc60b56a8f37d9bb0701f5dd1c66f09ffdb3dec49d8372974ea882385e9173",
+  "errors": {
+    "1-43d74a9": "Missed 152 layers",
+    "1-b74f0bb": "Missed 152 layers",
+    "2-9c9906f": "Missing the pair of 10-crop errors",
+    "2-aa8a7b1": "Missing the pair of 10-crop errors",
+    "2-cdf9223": "Missing the pair of 10-crop errors",
+    "6-ed847e8": "Used Table 3 instead of Table 4",
+    "17-4f5245e": "Confused CIFAR and ImageNet crops",
+    "18-2b2a910": "Missed the Table 3 option B value",
+    "18-f62c597": "Missed the Table 3 option B value",
+    "18-fd421ee": "Missed the Table 3 option B value"
+  }
+}

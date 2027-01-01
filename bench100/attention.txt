@@ -1,0 +1,20 @@
+3|6|How many identical layers make up the encoder stack?
+5|2048|What is the inner dimensionality d_ff of the position-wise feed-forward network described in section 3.3?
+0|No energy measurement|How many kWh did training the big model consume?
+7|8 NVIDIA P100|How many GPUs and which model did the authors train on?
+7|Adam|Which optimizer updated the parameters during training?
+8|4|What beam size was used for machine translation decoding?
+7|4000|How many training steps were used for learning rate warmup?
+0|No hardware purchase price|How much did the authors pay in dollars to buy their training machine?
+8|0.1|What value did the authors use for label smoothing?
+6|sine and cosine|Which two trigonometric functions supply positional information?
+3|512|What output dimension was chosen to facilitate residual connections?
+0|No Spanish benchmark|What BLEU score did this paper report for English to Spanish translation?
+7|37000|Approximately how many tokens were in the shared source-target vocabulary for English-German?
+8|20|How many final checkpoints were averaged for the big translation models?
+7|300000|How many steps did the big models train for?
+0|No power draw|What was the measured peak power draw in watts per GPU during the experiment?
+1|28.4|What English-to-German BLEU score does the abstract report for WMT 2014?
+5|8|How many parallel attention heads are described in section 3.2.2?
+10|21|What beam size was used for English constituency parsing?
+0|No per-run variance|What standard deviation across ten independent training runs was reported for English-German BLEU?

@@ -1,0 +1,20 @@
+10|410 ppm|What was the atmospheric CO2 concentration in parts per million in 2019?
+11|3.3 to 3.6 billion|How many people live in contexts highly vulnerable to climate change?
+17|55%|By what percentage did unit costs of wind energy fall from 2010 to 2019?
+0|No city inventory|How many tonnes of CO2 did the city of Chennai emit in 2024?
+25|0.45 degrees Celsius|What is the best estimate of warming per 1000 GtCO2 emitted by people?
+11|15 times|How much higher was death from floods, droughts and storms in highly versus very low vulnerability regions in 2010-2020?
+26|early 2050s|In pathways limiting warming to 1.5 degrees with no or limited overshoot, when is global net zero CO2 reached?
+0|No specific site|How many solar panels were installed on the IPCC headquarters roof in 2022?
+10|2400 GtCO2|What is the central estimate of cumulative net CO2 emissions from 1850 through 2019?
+11|0.20 m|How much did global mean sea level rise from 1901 to 2018 in metres?
+17|85%|By what percentage did lithium-ion battery unit costs fall during 2010-2019?
+0|No company specific emissions|What was Tesla's exact Scope 1 emissions total in 2023?
+25|500 GtCO2|What remaining carbon budget from the beginning of 2020 gave a 50 percent chance of limiting warming to 1.5 degrees?
+10|1866 ppb|What atmospheric methane concentration in parts per billion is given for 2019?
+11|3.7 mm per year|What was the central estimate of the average annual rate of sea level rise from 2006 through 2018?
+0|No station record|What was the exact noon temperature at London Heathrow on 1 June 2021?
+34|40 to 70%|How much could demand-side measures reduce emissions in end-use sectors by 2050 compared with baseline scenarios?
+10|59 GtCO2-eq|What was the central estimate of global net anthropogenic GHG emissions in 2019 in GtCO2-equivalent?
+26|early 2070s|When do pathways limiting warming to 2 degrees with greater than 67% probability reach net zero CO2?
+0|No country sales count|How many electric cars were sold in Norway in January 2025?

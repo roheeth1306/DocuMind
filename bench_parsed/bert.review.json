@@ -1,0 +1,8 @@
+{
+  "sha256": "096de20cd7b8e29f259d880c7deae0fabc69e5738326b055d3dfb23fdf5316cd",
+  "errors": {
+    "3-8039627": "No sequence count",
+    "3-a7bab56": "Gave word count instead of sequences",
+    "7-8ad72b2": "Missed 64 TPU chips"
+  }
+}

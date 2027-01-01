@@ -1,0 +1,10 @@
+{
+  "sha256": "e943de0a03ca48bb177c6800946f0fcddbed8522e38702d94ca2406155b3a695",
+  "errors": {
+    "2-cf5b504": "Missed average job gains",
+    "19-11ab6c3": "Missed the cover date",
+    "19-bf690e9": "Missed the cover date",
+    "19-f169a9a": "Missed the cover date",
+    "20-c9e8664": "Applied the May 2024 observation to a missing May 2025 result"
+  }
+}

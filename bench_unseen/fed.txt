@@ -1,0 +1,20 @@
+4|2%|What annual inflation rate does the Committee seek on average over time?
+7|248000|How many jobs per month were added on average in the first five months of 2024?
+0|No later actual|What was the actual unemployment rate for December 2025?
+3|Jerome Powell|Who signed the transmittal letter as Chair?
+11|4.8%|How much did PCE energy prices rise over the twelve months ending May 2024?
+12|12.2%|At what annual rate did PCE food inflation peak in August 2022?
+0|No state figure|What was the unemployment rate specifically in Hawaii in May 2024?
+9|1.7 trillion dollars|Approximately how much had the Fed reduced its securities holdings since balance sheet reduction started?
+21|62.5%|What was the labor force participation rate in May 2024?
+7|food and energy|Which two categories does core PCE leave out?
+0|No item price|What was the average retail price per gallon of whole milk in Ohio in May 2024?
+13|down 1.1%|In which direction and by what percentage did core goods prices move over the year to May 2024?
+14|3.4%|What was the twelve-month rise in core nonhousing services prices as of May 2024?
+19|4.0%|What was the national unemployment rate in May 2024?
+0|No payroll count|How many employees worked at the Cleveland Federal Reserve Bank in July 2024?
+33|0.7 percentage point|How many percentage points did net exports subtract from first-quarter GDP growth?
+13|5.5%|How much did housing services prices rise over the year ending May 2024?
+7|7.1%|What peak annual PCE inflation rate does the summary give for June 2022?
+1|July 5 2024|What is the release date printed on the cover?
+0|No actual 2025 outcome|What was the realized annual PCE inflation rate in May 2025?

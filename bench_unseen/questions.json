@@ -1,0 +1,537 @@
+{
+  "bert": {
+    "pdf": "tests\\fixtures\\bert.pdf",
+    "url": "https://arxiv.org/pdf/1810.04805",
+    "sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+    "items": [
+      {
+        "page": 3,
+        "reference": "340 million",
+        "question": "How many total parameters does BERT Large have?"
+      },
+      {
+        "page": 4,
+        "reference": "30000",
+        "question": "How many entries are in the WordPiece vocabulary?"
+      },
+      {
+        "page": 13,
+        "reference": "256 sequences",
+        "question": "What sequence batch size was used for pre-training?"
+      },
+      {
+        "page": 0,
+        "reference": "No cost",
+        "question": "What was the actual dollar cost of one four-day pre-training run?"
+      },
+      {
+        "page": 5,
+        "reference": "800 million",
+        "question": "How many words did BooksCorpus contribute?"
+      },
+      {
+        "page": 4,
+        "reference": "80%",
+        "question": "Among selected masked LM positions, how often was the explicit MASK token used?"
+      },
+      {
+        "page": 13,
+        "reference": "64",
+        "question": "How many TPU chips in total were used for the larger model?"
+      },
+      {
+        "page": 0,
+        "reference": "No German corpus",
+        "question": "How many German Wikipedia articles were in a separate German pre-training corpus?"
+      },
+      {
+        "page": 6,
+        "reference": "3",
+        "question": "How many epochs of fine tuning were used across all GLUE tasks?"
+      },
+      {
+        "page": 13,
+        "reference": "10000",
+        "question": "How many initial steps did the learning rate warmup span?"
+      },
+      {
+        "page": 3,
+        "reference": "16",
+        "question": "How many self-attention heads are specified for BERT Large?"
+      },
+      {
+        "page": 0,
+        "reference": "No smartphone benchmark",
+        "question": "What was BERT Base's median inference latency on an iPhone 15?"
+      },
+      {
+        "page": 4,
+        "reference": "50%",
+        "question": "In next sentence prediction how often is the second sentence random?"
+      },
+      {
+        "page": 5,
+        "reference": "2500 million",
+        "question": "How many words were drawn from English Wikipedia?"
+      },
+      {
+        "page": 13,
+        "reference": "4 days",
+        "question": "How long did each pre-training job take?"
+      },
+      {
+        "page": 0,
+        "reference": "No power consumption",
+        "question": "How many megawatt-hours did the TPU pod consume per training run?"
+      },
+      {
+        "page": 3,
+        "reference": "1024",
+        "question": "What hidden size H is given for BERT Large?"
+      },
+      {
+        "page": 4,
+        "reference": "15%",
+        "question": "What share of WordPiece positions are selected for masked language modeling?"
+      },
+      {
+        "page": 13,
+        "reference": "512",
+        "question": "What is the maximum combined input length in tokens in the pre-training procedure?"
+      },
+      {
+        "page": 0,
+        "reference": "No training staff count",
+        "question": "How many engineers were on call overnight for each pre-training job?"
+      }
+    ]
+  },
+  "fed": {
+    "pdf": "tests\\fixtures\\fed.pdf",
+    "url": "https://www.federalreserve.gov/monetarypolicy/files/20240705_mprfullreport.pdf",
+    "sha256": "6cfad88dd4ee058a01db2012bf009c18da45e5306301edf3ff5d3b486644d09d",
+    "items": [
+      {
+        "page": 4,
+        "reference": "2%",
+        "question": "What annual inflation rate does the Committee seek on average over time?"
+      },
+      {
+        "page": 7,
+        "reference": "248000",
+        "question": "How many jobs per month were added on average in the first five months of 2024?"
+      },
+      {
+        "page": 0,
+        "reference": "No later actual",
+        "question": "What was the actual unemployment rate for December 2025?"
+      },
+      {
+        "page": 3,
+        "reference": "Jerome Powell",
+        "question": "Who signed the transmittal letter as Chair?"
+      },
+      {
+        "page": 11,
+        "reference": "4.8%",
+        "question": "How much did PCE energy prices rise over the twelve months ending May 2024?"
+      },
+      {
+        "page": 12,
+        "reference": "12.2%",
+        "question": "At what annual rate did PCE food inflation peak in August 2022?"
+      },
+      {
+        "page": 0,
+        "reference": "No state figure",
+        "question": "What was the unemployment rate specifically in Hawaii in May 2024?"
+      },
+      {
+        "page": 9,
+        "reference": "1.7 trillion dollars",
+        "question": "Approximately how much had the Fed reduced its securities holdings since balance sheet reduction started?"
+      },
+      {
+        "page": 21,
+        "reference": "62.5%",
+        "question": "What was the labor force participation rate in May 2024?"
+      },
+      {
+        "page": 7,
+        "reference": "food and energy",
+        "question": "Which two categories does core PCE leave out?"
+      },
+      {
+        "page": 0,
+        "reference": "No item price",
+        "question": "What was the average retail price per gallon of whole milk in Ohio in May 2024?"
+      },
+      {
+        "page": 13,
+        "reference": "down 1.1%",
+        "question": "In which direction and by what percentage did core goods prices move over the year to May 2024?"
+      },
+      {
+        "page": 14,
+        "reference": "3.4%",
+        "question": "What was the twelve-month rise in core nonhousing services prices as of May 2024?"
+      },
+      {
+        "page": 19,
+        "reference": "4.0%",
+        "question": "What was the national unemployment rate in May 2024?"
+      },
+      {
+        "page": 0,
+        "reference": "No payroll count",
+        "question": "How many employees worked at the Cleveland Federal Reserve Bank in July 2024?"
+      },
+      {
+        "page": 33,
+        "reference": "0.7 percentage point",
+        "question": "How many percentage points did net exports subtract from first-quarter GDP growth?"
+      },
+      {
+        "page": 13,
+        "reference": "5.5%",
+        "question": "How much did housing services prices rise over the year ending May 2024?"
+      },
+      {
+        "page": 7,
+        "reference": "7.1%",
+        "question": "What peak annual PCE inflation rate does the summary give for June 2022?"
+      },
+      {
+        "page": 1,
+        "reference": "July 5 2024",
+        "question": "What is the release date printed on the cover?"
+      },
+      {
+        "page": 0,
+        "reference": "No actual 2025 outcome",
+        "question": "What was the realized annual PCE inflation rate in May 2025?"
+      }
+    ]
+  },
+  "apollo": {
+    "pdf": "tests\\fixtures\\apollo.pdf",
+    "url": "https://science.nasa.gov/wp-content/uploads/2023/09/Apollo_11.pdf",
+    "sha256": "fcb1ae7a88e5251559dde0b7d51ec71f06795cf78f64491aa9594fdf9ca89334",
+    "items": [
+      {
+        "page": 5,
+        "reference": "July 16",
+        "question": "What launch date does the Apollo 11 press kit announce?"
+      },
+      {
+        "page": 6,
+        "reference": "39-A",
+        "question": "Which Kennedy Space Center launch complex is named for liftoff?"
+      },
+      {
+        "page": 0,
+        "reference": "No actual viewers",
+        "question": "How many people actually watched the first moonwalk on television worldwide?"
+      },
+      {
+        "page": 5,
+        "reference": "38",
+        "question": "How old was Neil Armstrong according to the press release?"
+      },
+      {
+        "page": 7,
+        "reference": "Michael Collins",
+        "question": "Who served as command module pilot on the prime crew?"
+      },
+      {
+        "page": 12,
+        "reference": "40 minutes",
+        "question": "In the plan how many minutes after Armstrong was Aldrin due to step onto the surface?"
+      },
+      {
+        "page": 0,
+        "reference": "No auction result",
+        "question": "What price did Armstrong's flight jacket fetch at auction in 2022?"
+      },
+      {
+        "page": 6,
+        "reference": "22 hours",
+        "question": "How long was the planned stay on the lunar surface including time inside the module?"
+      },
+      {
+        "page": 8,
+        "reference": "Saturn V",
+        "question": "Which launch vehicle would restart its third stage for translunar injection?"
+      },
+      {
+        "page": 19,
+        "reference": "Honolulu",
+        "question": "The target splashdown was roughly 1040 nautical miles southwest of which city?"
+      },
+      {
+        "page": 0,
+        "reference": "No 2019 attendance",
+        "question": "How many visitors attended the Kennedy Space Center anniversary celebrations in July 2019?"
+      },
+      {
+        "page": 10,
+        "reference": "60 by 170 nautical miles",
+        "question": "What two altitudes in nautical miles define the initial elliptical lunar orbit?"
+      },
+      {
+        "page": 5,
+        "reference": "President Nixon",
+        "question": "Which US President signed the plaque fixed to the lunar landing vehicle?"
+      },
+      {
+        "page": 16,
+        "reference": "12 hours",
+        "question": "What optional delay was allowed for the transearth injection burn?"
+      },
+      {
+        "page": 0,
+        "reference": "No postflight actual",
+        "question": "How many grams of Apollo 11 samples were on display in Paris in 2020?"
+      },
+      {
+        "page": 12,
+        "reference": "descent stage",
+        "question": "Which part of the lunar module would act as the launch pad for the crew cabin?"
+      },
+      {
+        "page": 19,
+        "reference": "400000 feet",
+        "question": "At what altitude in feet does the plan define entry into Earth's atmosphere?"
+      },
+      {
+        "page": 7,
+        "reference": "Gemini 8",
+        "question": "Which Gemini mission had Armstrong commanded?"
+      },
+      {
+        "page": 6,
+        "reference": "9:32 am EDT",
+        "question": "At what local clock time was launch scheduled at Kennedy Space Center?"
+      },
+      {
+        "page": 0,
+        "reference": "No later biography",
+        "question": "In which year did Michael Collins publish his autobiography?"
+      }
+    ]
+  },
+  "declaration": {
+    "pdf": "tests\\fixtures\\declaration.pdf",
+    "url": "https://www.govinfo.gov/content/pkg/GOVMAN-2022-12-31/pdf/GOVMAN-2022-12-31-Declaration-of-Independence-2.pdf",
+    "sha256": "4b3baf37d47cfa051619858b68185dff413d6126fd3fe76140f441ac2af5ae66",
+    "items": [
+      {
+        "page": 1,
+        "reference": "July 4 1776",
+        "question": "On what date did the Second Continental Congress take this action?"
+      },
+      {
+        "page": 1,
+        "reference": "consent of the governed",
+        "question": "From what source do governments derive their just powers according to the opening argument?"
+      },
+      {
+        "page": 0,
+        "reference": "No signing time",
+        "question": "At exactly what hour did Benjamin Franklin sign the document?"
+      },
+      {
+        "page": 2,
+        "reference": "trial by jury",
+        "question": "What type of trial did the authors say they were often denied?"
+      },
+      {
+        "page": 3,
+        "reference": "lives fortunes sacred honor",
+        "question": "Which three things do the authors pledge to one another at the end?"
+      },
+      {
+        "page": 4,
+        "reference": "56",
+        "question": "How many signatures does the document say appear on the Declaration?"
+      },
+      {
+        "page": 0,
+        "reference": "No ages",
+        "question": "How old was George Walton when he signed?"
+      },
+      {
+        "page": 2,
+        "reference": "consent",
+        "question": "What was missing when taxes were imposed according to the grievances?"
+      },
+      {
+        "page": 4,
+        "reference": "Georgia",
+        "question": "Which state is listed for Lyman Hall?"
+      },
+      {
+        "page": 3,
+        "reference": "repeated injury",
+        "question": "What response did the authors say their repeated petitions received?"
+      },
+      {
+        "page": 0,
+        "reference": "No vote tally",
+        "question": "What was the numerical vote tally of the Virginia delegation on independence?"
+      },
+      {
+        "page": 5,
+        "reference": "Delaware",
+        "question": "Which state is associated with Caesar Rodney in the list of signers?"
+      },
+      {
+        "page": 2,
+        "reference": "king's will",
+        "question": "On whose will were judges made dependent for tenure and salaries?"
+      },
+      {
+        "page": 1,
+        "reference": "life liberty pursuit of happiness",
+        "question": "Name the three examples of unalienable rights in the opening paragraphs."
+      },
+      {
+        "page": 0,
+        "reference": "No print run",
+        "question": "How many printed broadsides were produced during the first night of printing?"
+      },
+      {
+        "page": 5,
+        "reference": "New York",
+        "question": "Under which state does the name Lewis Morris appear?"
+      },
+      {
+        "page": 2,
+        "reference": "civil power",
+        "question": "What authority did the king allegedly try to make the military superior to?"
+      },
+      {
+        "page": 3,
+        "reference": "foreign mercenaries",
+        "question": "What kind of armies was the king said to be transporting at that time?"
+      },
+      {
+        "page": 1,
+        "reference": "people",
+        "question": "Who has the right to alter or abolish destructive government according to this text?"
+      },
+      {
+        "page": 0,
+        "reference": "No paper measurements",
+        "question": "What was the width of the original parchment in inches?"
+      }
+    ]
+  },
+  "cache": {
+    "pdf": "tests\\fixtures\\cache.pdf",
+    "url": "https://www.rfc-editor.org/rfc/rfc9111.pdf",
+    "sha256": "2663227a94ec8a81892a02f5697fc15c578571cdee96407adb5c60a60236c76f",
+    "items": [
+      {
+        "page": 20,
+        "reference": "seconds",
+        "question": "Which unit of time does the Age field use?"
+      },
+      {
+        "page": 14,
+        "reference": "10%",
+        "question": "What typical percentage of the interval since Last-Modified is suggested for heuristic expiration?"
+      },
+      {
+        "page": 22,
+        "reference": "only-if-cached",
+        "question": "Which request directive asks to obtain only a stored response?"
+      },
+      {
+        "page": 0,
+        "reference": "No CDN benchmark",
+        "question": "What cache hit ratio did Fastly achieve worldwide in May 2024?"
+      },
+      {
+        "page": 11,
+        "reference": "Vary",
+        "question": "Which header field names the request fields a cache uses to distinguish selected responses?"
+      },
+      {
+        "page": 21,
+        "reference": "max-stale",
+        "question": "Which request directive expresses willingness to accept a response past expiration?"
+      },
+      {
+        "page": 17,
+        "reference": "304",
+        "question": "Which numeric validation response status indicates Not Modified?"
+      },
+      {
+        "page": 0,
+        "reference": "No specific browser capacity",
+        "question": "What maximum disk cache size in MB does Chrome 120 use on Windows?"
+      },
+      {
+        "page": 24,
+        "reference": "private",
+        "question": "Which unqualified directive limits storage to private caches rather than shared caches?"
+      },
+      {
+        "page": 6,
+        "reference": "2147483648",
+        "question": "What historical integer represents infinity in the delta-seconds discussion?"
+      },
+      {
+        "page": 21,
+        "reference": "min-fresh",
+        "question": "Which request directive asks that a response stay fresh for at least a specified number of seconds?"
+      },
+      {
+        "page": 0,
+        "reference": "No pricing",
+        "question": "How much does CloudFront charge per million cache lookups in Singapore?"
+      },
+      {
+        "page": 25,
+        "reference": "s-maxage",
+        "question": "Which shared-cache directive overrides both max-age and Expires for freshness lifetime?"
+      },
+      {
+        "page": 18,
+        "reference": "HEAD",
+        "question": "Which HTTP method can freshen stored GET responses without transferring the body?"
+      },
+      {
+        "page": 22,
+        "reference": "504",
+        "question": "What gateway error code is suggested if a disconnected cache cannot satisfy must-revalidate?"
+      },
+      {
+        "page": 0,
+        "reference": "No benchmark hardware",
+        "question": "How many gigabytes of RAM did the authors use when benchmarking a proxy cache?"
+      },
+      {
+        "page": 26,
+        "reference": "Expires",
+        "question": "Which response field gives an absolute date and time after which a response is stale?"
+      },
+      {
+        "page": 22,
+        "reference": "no-transform",
+        "question": "Which request directive tells intermediaries to avoid modifying the content?"
+      },
+      {
+        "page": 27,
+        "reference": "Warning",
+        "question": "What field for additional information about possibly incorrect responses was obsoleted by this specification?"
+      },
+      {
+        "page": 0,
+        "reference": "No browser defaults",
+        "question": "Which cache eviction algorithm did Firefox 125 use by default?"
+      }
+    ]
+  }
+}

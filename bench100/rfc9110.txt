@@ -1,0 +1,20 @@
+74|GET|Which HTTP method requests transfer of a current selected representation?
+128|202|Which status means accepted for processing but processing is incomplete?
+80|CONNECT|What request method creates a tunnel to an origin?
+0|No Chrome telemetry|What percentage of Chrome requests used CONNECT in March 2025?
+143|504|A proxy waited too long for an upstream reply. Which gateway status code fits?
+138|405|Which code means the server knows the method but the resource does not support it?
+129|206|Which success code covers fulfilling a range request with partial content?
+0|No CDN measurements|What was the median 2024 latency of a Cloudflare GET in Paris?
+82|TRACE|Which method performs an application-level loop-back of a request?
+139|411|What is the numeric Length Required status?
+140|414|Which status applies when the URI itself is too long?
+0|No browser market statistics|What market share did Firefox have in Japan in June 2023?
+81|OPTIONS|Which method asks for information about available communication options?
+142|426|What is the status number for Upgrade Required?
+143|502|Which code indicates a gateway got an invalid response from an upstream server?
+0|No website logs|How many 502 errors did Wikipedia record in October 2024?
+137|401|What is the numeric status for a request lacking valid authentication credentials?
+129|205|Which success response asks the user agent to reset the document view?
+139|409|Which status signals a conflict with the current state of a target resource?
+0|No browser defaults|How many seconds is the default request timeout in Safari 18.2?
