@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 282" width="1200" height="282" role="img" aria-labelledby="title desc">
+<title id="title">DocuMind</title>
+<desc id="desc">Ask your PDFs. Check the evidence. A stack of report pages leads to a highlighted table cell and its citation.</desc>
+<defs>
+  <linearGradient id="base" x2="1" y2=".45"><stop stop-color="#090d1b"/><stop offset=".7" stop-color="#19163a"/><stop offset="1" stop-color="#0a1d2e"/></linearGradient>
+  <linearGradient id="accent" x2="1" y2="1"><stop stop-color="#b598ff"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#27dfea"/></linearGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#948bc6" opacity=".32"/></pattern>
+  <rect id="paper" width="196" height="206" rx="16"/>
+</defs>
+<rect width="1200" height="282" rx="22" fill="url(#base)"/>
+<rect x="650" y="14" width="534" height="250" fill="url(#dots)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+  <g transform="translate(54 50) scale(2.8)">
+    <rect width="23" height="25" rx="7" fill="url(#accent)"/>
+    <path d="M6.5 7h7.2a4.8 4.8 0 0 1 0 9.6H6.5z" fill="#0c0e21"/>
+    <circle cx="18.7" cy="6.7" r="2.1" fill="white"/>
+  </g>
+  <text x="141" y="111" font-size="74" font-weight="700" letter-spacing="-3" fill="#fff">DocuMind</text>
+  <text x="56" y="171" font-size="32" fill="#e3e5fa">Ask your PDFs. Check the evidence.</text>
+  <text x="57" y="227" font-size="16" font-weight="600" letter-spacing="3" fill="#75e6df">LOCAL AI  /  HYBRID SEARCH  /  OCR</text>
+  <g transform="translate(812 38)" stroke-width="2">
+    <use href="#paper" transform="translate(-61 6) rotate(-10 98 103)" fill="#26214b" stroke="#6553a4"/>
+    <use href="#paper" transform="translate(-30 2) rotate(-5 98 103)" fill="#282653" stroke="#8d75ed"/>
+    <use href="#paper" fill="#111730" stroke="#b19bff"/>
+    <path d="M24 28h92 M24 44h57" stroke="#b099fb" stroke-width="7" stroke-linecap="round"/>
+    <path d="M24 71h147 M24 82h122 M24 175h147 M24 186h111" stroke="#69719b" stroke-width="4" stroke-linecap="round"/>
+    <rect x="23" y="101" width="150" height="54" rx="4" stroke="#48527c" fill="#202946"/>
+    <path d="M23 128h150 M73 101v54 M123 101v54" stroke="#48527c"/>
+    <rect x="73" y="128" width="50" height="27" rx="4" fill="#124249" stroke="#5cebd8"/>
+    <text x="98" y="147" text-anchor="middle" fill="#affff1" font-size="15" font-weight="bold">2.1%</text>
+    <path d="M123 141h66q11 0 11-11V98q0-10 10-10h11" fill="none" stroke="#5cebd8"/>
+    <rect x="221" y="68" width="106" height="40" rx="20" fill="#72e9d6"/>
+    <text x="274" y="94" text-anchor="middle" font-size="16" font-weight="bold" fill="#07272d">[2] p. 2</text>
+  </g>
+</g>
+</svg>
